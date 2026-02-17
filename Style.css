@@ -1,0 +1,109 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*Containers*/
+.Triplecontainer{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 10px;
+}
+
+.DobleContainer{
+    display: grid;
+    grid-template-columns: 25% 75%;
+    gap: 10px;
+    margin: 15px;
+}
+
+.ContainerBtn{
+    display: block;         
+    width: fit-content;
+    background-color: #0000FF;
+    color: #FFFFFF;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin: 15px auto;
+}
+
+.Container img {
+    display: block;
+    margin: 15px auto;
+}
+
+.Container{
+    border-radius: 30px;
+    border: 2px solid;
+    align-items: center;
+    padding: 10px;
+}
+
+.Container h2 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.Container p {
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.Container h2, .Container p {
+    color: #0000FF;
+}
+
+/*Text Location*/
+.LeftText{
+    text-align: left;
+}
+
+.RightText{
+    text-align: right;
+}
+
+.CenterText{
+    text-align: center;
+}
+
+#header{
+    color: #0000FF;
+    text-align: center;
+}
+
+/*Doctor cards*/
+#Doctor1{
+    background-color: #F08080;
+    border-color: #FF7F50;
+}
+
+#Doctor2{
+    background-color: #90EE90;
+    border-color: #008000;
+}
+
+#Doctor3{
+    background-color: #ADD8E6;
+    border-color: #0000FF;
+}
+
+#Doctor4{
+    background-color: #ADD8E6;
+    border-color: #0000FF;
+}
+
+#Doctor5{
+    background-color: #90EE90;
+    border-color: #008000;
+}
+
+#Doctor6{
+    background-color: #F08080;
+    border-color: #FF7F50;
+}
+
+/*Footer*/
+#Footer{
+    padding: 15px;
+    background-color: #FFB6C1;
+    color: #0000FF;
+}
+        
